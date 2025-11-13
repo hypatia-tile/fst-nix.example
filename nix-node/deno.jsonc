@@ -1,0 +1,21 @@
+{
+  // corresponding to compiler options in tsconfig.json
+  "compilerOptions": {
+    "allowJs": true,
+    "lib": [
+      "deno.window"
+    ],
+    "strict": true
+    // ...etc
+  },
+  // Corresponding to import properties in import-map
+  "imports": {
+    "@typescript-eslint/typescript-estree": "npm:@typescript-eslint/typescript-estree"
+  },
+  // coresponding to scope for import-map
+  "scopes": {
+    "https://deno.land/x/example": {
+      "https://deno.land/std@0.1777.0/": "./patched/"
+    }
+  }
+}
