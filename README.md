@@ -71,3 +71,8 @@ In `flake.nix` specify `sub` directory in inputs section:
 }
 ```
 
+
+## Overlays
+
+We can expand Nixpkgs using overlays; apply patches or add new packages to Nixpkgs .
+
